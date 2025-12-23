@@ -1,0 +1,6 @@
+@API_Gastos_HostAddress = http://localhost:5103
+
+GET {{API_Gastos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

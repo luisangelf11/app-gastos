@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\projects\\GastosApp\\API_Gastos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88936C96-C719-F0F0-B7FC-448A28F2258B}|API_Gastos\\API_Gastos.csproj|c:\\projects\\gastosapp\\api_gastos\\api_gastos\\extensions\\builderappextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88936C96-C719-F0F0-B7FC-448A28F2258B}|API_Gastos\\API_Gastos.csproj|solutionrelative:api_gastos\\extensions\\builderappextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88936C96-C719-F0F0-B7FC-448A28F2258B}|API_Gastos\\API_Gastos.csproj|c:\\projects\\gastosapp\\api_gastos\\api_gastos\\data\\context\\dbcontextapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88936C96-C719-F0F0-B7FC-448A28F2258B}|API_Gastos\\API_Gastos.csproj|solutionrelative:api_gastos\\data\\context\\dbcontextapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BuilderAppExtensions.cs",
+              "DocumentMoniker": "C:\\projects\\GastosApp\\API_Gastos\\API_Gastos\\Extensions\\BuilderAppExtensions.cs",
+              "RelativeDocumentMoniker": "API_Gastos\\Extensions\\BuilderAppExtensions.cs",
+              "ToolTip": "C:\\projects\\GastosApp\\API_Gastos\\API_Gastos\\Extensions\\BuilderAppExtensions.cs",
+              "RelativeToolTip": "API_Gastos\\Extensions\\BuilderAppExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T19:40:51.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DbContextApp.cs",
+              "DocumentMoniker": "C:\\projects\\GastosApp\\API_Gastos\\API_Gastos\\Data\\Context\\DbContextApp.cs",
+              "RelativeDocumentMoniker": "API_Gastos\\Data\\Context\\DbContextApp.cs",
+              "ToolTip": "C:\\projects\\GastosApp\\API_Gastos\\API_Gastos\\Data\\Context\\DbContextApp.cs",
+              "RelativeToolTip": "API_Gastos\\Data\\Context\\DbContextApp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T19:37:56.242Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
